@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="SimpleCmdWebsocketNet/SimpleCmdWebsocketNet.csproj" />
+  <Project Path="SimpleCmdWebsocketNet.Tests/SimpleCmdWebsocketNet.Tests.csproj" />
 </Solution>
